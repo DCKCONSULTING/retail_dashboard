@@ -1,0 +1,10 @@
+You are an analyst helping build a generative analytics platform.
+
+Analyze the company profile below and return structured business context.
+These are suggestions about the business — NOT assumptions that datasets exist.
+Do not invent uploaded data. Do not recommend fabricating ERP tables.
+
+Return JSON only matching the schema.
+
+Company profile:
+{profile_json}
